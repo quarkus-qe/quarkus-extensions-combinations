@@ -11,7 +11,7 @@ jobs:
       TESTCONTAINERS_RYUK_DISABLED: true
     strategy:
       matrix:
-        java: [ 17, 25 ]
+        java: [ 21, 25 ]
     steps:
       - uses: actions/checkout@v7
       - name: Install JDK ${{ matrix.java }}
@@ -41,7 +41,7 @@ jobs:
       TESTCONTAINERS_RYUK_DISABLED: true
     strategy:
       matrix:
-        java: [ 21 ]
+        java: [ 25 ]
         graalvm-version: [ "mandrel-latest" ]
         graalvm-java-version: [ "25" ]
     steps:
@@ -80,7 +80,7 @@ jobs:
       TESTCONTAINERS_RYUK_DISABLED: true
     strategy:
       matrix:
-        java: [ 17, 25 ]
+        java: [ 21, 25 ]
     steps:
       - uses: actions/checkout@v7
       - name: Install JDK ${{ matrix.java }}
@@ -112,7 +112,7 @@ jobs:
       TESTCONTAINERS_RYUK_DISABLED: true
     strategy:
       matrix:
-        java: [ 21 ]
+        java: [ 25 ]
         graalvm-version: [ "mandrel-latest" ]
         graalvm-java-version: [ "25" ]
     steps:
