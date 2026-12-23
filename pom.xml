@@ -16,8 +16,8 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
         <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>
-        <quarkus.version>4.0.1</quarkus.version>
-        <quarkus.ide-config.version>4.0.1</quarkus.ide-config.version>
+        <quarkus.version>4.0.2.1</quarkus.version>
+        <quarkus.ide-config.version>4.0.2.1</quarkus.ide-config.version>
         <awaitility.version>4.4.0</awaitility.version>
         <rest-assured.version>7.0.1</rest-assured.version>
         <surefire-plugin.version>3.7.0</surefire-plugin.version>
